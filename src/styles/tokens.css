@@ -1,0 +1,20 @@
+/* Design tokens: change these values to update the theme consistently. */
+:root {
+  --color-text: #f8fcff;
+  --color-muted: rgba(237, 250, 252, 0.78);
+  --color-accent-start: #5ab9ff;
+  --color-accent-end: #3976ed;
+  --glass-surface: rgba(255, 255, 255, 0.1);
+  --glass-surface-strong: rgba(255, 255, 255, 0.18);
+  --glass-border: rgba(255, 255, 255, 0.3);
+  --glass-highlight: rgba(255, 255, 255, 0.52);
+  --glass-shadow: rgba(13, 25, 61, 0.24);
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+  --radius-xl: 32px;
+}

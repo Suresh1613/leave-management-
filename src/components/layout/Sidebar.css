@@ -1,0 +1,64 @@
+/* A quiet, full-height glass navigation rail inspired by the provided reference. */
+.app-sidebar {
+  top: 0;
+  min-height: 100vh;
+  margin-top: calc(-1 * clamp(28px, 6vw, 72px));
+  padding: 18px 0;
+  overflow: hidden;
+  border: 1px solid rgba(202, 231, 255, 0.14);
+  border-radius: 0 0 20px 20px;
+  background:
+    radial-gradient(28rem 19rem at 15% 107%, rgba(127, 111, 255, 0.38), transparent 70%),
+    radial-gradient(22rem 22rem at 110% 46%, rgba(53, 211, 211, 0.18), transparent 68%),
+    linear-gradient(165deg, rgba(26, 55, 107, 0.9), rgba(10, 34, 75, 0.84) 52%, rgba(14, 55, 89, 0.76));
+  box-shadow: inset -1px 0 rgba(221, 244, 255, 0.12), inset 0 1px rgba(255, 255, 255, 0.15), 18px 0 34px rgba(2, 14, 46, 0.2);
+  backdrop-filter: blur(26px) saturate(145%);
+  -webkit-backdrop-filter: blur(26px) saturate(145%);
+}
+
+.sidebar-list { gap: 0; }
+.sidebar-link {
+  min-height: 52px;
+  padding: 13px 17px;
+  border-width: 1px 0;
+  border-radius: 0;
+  color: rgba(242, 248, 255, 0.84);
+  font-size: 1rem;
+  font-weight: 650;
+}
+
+.sidebar-link:hover,
+.sidebar-link.is-active {
+  border-color: rgba(220, 244, 255, 0.1);
+  background: linear-gradient(90deg, rgba(211, 232, 255, 0.17), rgba(201, 231, 255, 0.08));
+  box-shadow: inset 0 1px rgba(255, 255, 255, 0.08);
+}
+
+.sidebar-icon { width: 22px; }
+.sidebar-chevron { color: rgba(230, 244, 255, 0.66); }
+.sidebar-sublist { gap: 0; margin: 0; padding: 0; border: 0; }
+.sidebar-sublist.is-open { max-height: 280px; padding: 4px 0 12px; }
+.sidebar-sublink {
+  min-height: 46px;
+  padding: 11px 20px 11px 49px;
+  border: 0;
+  border-radius: 0;
+  color: rgba(238, 245, 255, 0.81);
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.sidebar-sublink:hover,
+.sidebar-sublink.is-active {
+  color: #fff;
+  border: 0;
+  background: linear-gradient(90deg, rgba(173, 218, 255, 0.13), transparent 86%);
+}
+
+@media (max-width: 900px) {
+  .app-sidebar { position: relative; top: auto; min-height: auto; margin-top: -12px; border-radius: 0 0 22px 22px; padding: 12px 0; }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .app-sidebar { background: #102c61; backdrop-filter: none; -webkit-backdrop-filter: none; }
+}

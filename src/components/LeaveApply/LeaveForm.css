@@ -1,0 +1,55 @@
+/* Form grid, fields, and native controls for the leave application feature. */
+.form-grid { display: grid; gap: 14px; }
+.form-row { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(190px, 1fr) minmax(190px, 1fr) minmax(130px, 0.75fr); gap: 14px; align-items: center; }
+.form-row .metric-card { align-self: center; justify-self: stretch; margin-top: 0 !important; }
+.form-row.split-2 { grid-template-columns: 60% 40%; align-items: stretch; }
+.field-group { display: flex; flex-direction: column; min-width: 0; gap: 6px; }
+.field-group label { margin-bottom: 2px; color: rgba(255,255,255,0.95); font-size: 0.95rem; font-weight: 700; }
+.required { color: #80d4ff; }
+.application-panel select, .application-panel input, .application-panel textarea { width: 100%; min-width: 0; border: 1px solid rgba(255,255,255,0.19); border-radius: 18px; outline: none; color: var(--color-text); background: rgba(8, 24, 57, 0.16); box-shadow: inset 0 1px rgba(255,255,255,0.15); transition: border-color 180ms ease, background-color 180ms ease, box-shadow 180ms ease; }
+.application-panel select, .application-panel input { height: 54px; padding: 14px 18px; }
+.application-panel textarea { min-height: 100px; padding: 18px; resize: vertical; }
+.application-panel select:focus, .application-panel input:focus, .application-panel textarea:focus { border-color: rgba(163,222,255,0.86); background-color: rgba(255,255,255,0.14); box-shadow: 0 0 0 4px rgba(89,190,255,0.2); }
+.application-panel select option { color: #fff; background: #142032; }
+.panel-card { min-height: 0; padding: 18px; border: 1px solid rgba(255,255,255,0.2); border-radius: 24px; background: linear-gradient(135deg, rgba(255,255,255,0.12), rgba(255,255,255,0.05)); }
+.reason-panel {
+  position: relative;
+  overflow: hidden;
+  padding: 14px;
+  border-color: rgba(216, 242, 255, 0.34);
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.2), rgba(157, 214, 255, 0.09) 42%, rgba(72, 125, 207, 0.12)),
+    rgba(16, 55, 101, 0.3);
+  box-shadow: inset 0 1px rgba(255, 255, 255, 0.42), inset 0 -1px rgba(6, 30, 78, 0.2), 0 18px 38px rgba(4, 30, 72, 0.16);
+  backdrop-filter: blur(24px) saturate(145%);
+  -webkit-backdrop-filter: blur(24px) saturate(145%);
+}
+.reason-panel::before {
+  position: absolute;
+  top: 0;
+  left: 9%;
+  width: 55%;
+  height: 1px;
+  content: "";
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.82), transparent);
+}
+.reason-panel textarea {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(223, 244, 255, 0.7) transparent;
+  border-color: rgba(222, 244, 255, 0.28);
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.13), rgba(113, 186, 255, 0.06));
+  box-shadow: inset 0 1px rgba(255, 255, 255, 0.25), inset 0 -1px rgba(4, 27, 66, 0.18);
+  backdrop-filter: blur(14px) saturate(130%);
+  -webkit-backdrop-filter: blur(14px) saturate(130%);
+}
+.reason-panel textarea::placeholder { color: rgba(224, 241, 255, 0.64); opacity: 1; }
+.reason-panel textarea::-webkit-scrollbar { width: 10px; }
+.reason-panel textarea::-webkit-scrollbar-track { margin: 10px 0; background: transparent; }
+.reason-panel textarea::-webkit-scrollbar-thumb { border: 3px solid transparent; border-radius: 999px; background: rgba(228, 246, 255, 0.72); background-clip: padding-box; }
+.reason-panel textarea::-webkit-scrollbar-thumb:hover { background: rgba(255, 255, 255, 0.92); background-clip: padding-box; }
+.reason-count { text-align: right; margin-top: 6px; }
+.status { padding: 10px 12px; border-radius: 12px; font-size: 0.95rem; }
+.status.error { color: #fee2e2; background: rgba(248,113,113,0.22); }
+.status.warning { color: #fef3c7; background: rgba(251,191,36,0.22); }
+@media (max-width: 1120px) and (min-width: 901px) { .form-row { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 900px) { .form-row, .form-row.split-2 { grid-template-columns: 1fr; } }

@@ -1,0 +1,8 @@
+/* Overall application width and decorative background lighting. */
+.app-shell { position: relative; isolation: isolate; width: min(1440px, calc(100% - 32px)); min-height: 100vh; margin: 0 auto; padding: clamp(28px, 6vw, 72px) 0; }
+.app-shell::before, .app-shell::after { position: fixed; z-index: -1; width: 34rem; height: 34rem; content: ""; border-radius: 50%; filter: blur(18px); pointer-events: none; }
+.app-shell::before { top: -16rem; right: -8rem; background: radial-gradient(circle, rgba(126, 216, 255, 0.6), transparent); }
+.app-shell::after { bottom: -19rem; left: -14rem; background: radial-gradient(circle, rgba(167, 139, 250, 0.5), transparent); }
+.page-grid { display: grid; grid-template-columns: 260px 1fr; gap: 24px; align-items: start; }
+@media (max-width: 900px) { .page-grid { grid-template-columns: 1fr; } }
+@media (max-width: 600px) { .app-shell { width: min(100% - 24px, 1200px); padding: 12px 0; } }

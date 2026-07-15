@@ -1,0 +1,13 @@
+/* Full-width action group: both buttons share the available row evenly. */
+.action-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.action-row .glass-btn { width: 100%; }
+
+@media (max-width: 600px) {
+  .action-row { grid-template-columns: 1fr; }
+}
